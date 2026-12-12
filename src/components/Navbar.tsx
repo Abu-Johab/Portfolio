@@ -26,10 +26,10 @@ export default function Navbar() {
       <nav className="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between">
         {/* Brand Logo */}
         <Link to="/" className="group flex items-center gap-2.5">
-          <span className="w-8 h-8 rounded-xl bg-gradient-to-tr from-sky-500 to-blue-600 text-white font-['Sora'] font-extrabold text-sm flex items-center justify-center shadow-xs shadow-sky-200">
+          <span className="w-8 h-8 rounded-xl bg-gradient-to-tr from-sky-500 to-blue-600 text-white font-['Sora'] font-extrabold text-sm flex items-center justify-center shadow-xs shadow-sky-200 group-hover:scale-105 transition-transform duration-200">
             J
           </span>
-          <span className="font-['Sora'] font-extrabold text-lg sm:text-xl text-slate-900 group-hover:text-sky-600 transition-colors">
+          <span className="font-['Sora'] font-extrabold text-lg sm:text-xl text-slate-900 group-hover:text-sky-600 transition-colors duration-200">
             Md. Abu Johab
           </span>
         </Link>

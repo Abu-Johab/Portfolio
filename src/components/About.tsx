@@ -52,10 +52,9 @@ function Fact({ label, value }: { label: string; value: string }) {
   );
 }
 
-export function SectionHeading({ index, title }: { index: string; title: string }) {
+export function SectionHeading({ title }: { index?: string; title: string }) {
   return (
     <div className="reveal flex items-baseline gap-4">
-      <span className="font-['Sora'] text-sky-700 text-sm font-mono font-bold">{index}</span>
       <h2 className="font-['Sora'] text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">{title}</h2>
       <div className="h-px flex-1 bg-gradient-to-r from-sky-300 via-sky-200 to-transparent" />
     </div>

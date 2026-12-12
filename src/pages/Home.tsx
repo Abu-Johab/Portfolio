@@ -4,9 +4,11 @@ import Hero from '@/components/Hero';
 import NewsTimeline from '@/components/NewsTimeline';
 import { publications, skills, profile, eventsGallery, datasetCreations, Publication } from '@/data/portfolio';
 import { getAssetUrl } from '@/utils/assets';
+import { useReveal } from '@/hooks/useReveal';
 import { ArrowRight, BookOpen, Briefcase, GraduationCap, Mail, Database, ExternalLink, Camera, Sparkles, Quote, X, Copy, Check } from 'lucide-react';
 
 export default function Home() {
+  const ref = useReveal<HTMLDivElement>();
   const recentPublications = publications.slice(0, 4);
   const [activeBibtex, setActiveBibtex] = useState<{ title: string; bibtex: string } | null>(null);
   const [modalCopied, setModalCopied] = useState(false);
@@ -30,14 +32,14 @@ export default function Home() {
   };
 
   return (
-    <div className="space-y-10 sm:space-y-12 pb-16 bg-gradient-to-b from-sky-50/50 via-slate-50 to-blue-50/30">
+    <div ref={ref} className="space-y-10 sm:space-y-12 pb-16 bg-gradient-to-b from-sky-50/50 via-slate-50 to-blue-50/30">
       <Hero />
 
       {/* News & Announcements Feed */}
       <NewsTimeline />
 
       {/* Mendeley Dataset Releases Section */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6">
+      <section className="reveal max-w-6xl mx-auto px-4 sm:px-6">
         <div className="rounded-2xl border border-sky-200/80 bg-gradient-to-br from-white via-sky-50/60 to-blue-50/40 p-6 sm:p-7 shadow-xs">
           <div className="flex items-center justify-between gap-4 mb-5 pb-3 border-b border-sky-100/80">
             <div>
@@ -86,7 +88,7 @@ export default function Home() {
       </section>
 
       {/* Recent Publications Section */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6">
+      <section className="reveal max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between gap-4 mb-5">
           <div>
             <span className="text-xs font-mono font-bold text-sky-700 uppercase tracking-wider">Publications</span>
@@ -155,7 +157,7 @@ export default function Home() {
       </section>
 
       {/* Activities & Workshop Spotlight Section */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6">
+      <section className="reveal max-w-6xl mx-auto px-4 sm:px-6">
         <div className="rounded-2xl border border-sky-200/80 bg-gradient-to-br from-white via-sky-50/50 to-blue-50/30 p-6 sm:p-7 shadow-xs">
           <div className="flex items-center justify-between gap-4 mb-5 pb-3 border-b border-sky-100/80">
             <div>
@@ -193,9 +195,9 @@ export default function Home() {
                   </h3>
                   <p className="text-xs text-slate-600 mt-1 font-normal line-clamp-2">{event.description}</p>
                 </div>
-                <div className="grid grid-cols-3 gap-2 mt-3.5 pt-2.5 border-t border-sky-100">
+                <div className="grid grid-cols-2 gap-4 mt-4 pt-3 border-t border-sky-100">
                   {event.images.map((imgSrc, idx) => (
-                    <div key={idx} className="h-16 rounded-lg overflow-hidden bg-sky-100">
+                    <div key={idx} className="h-36 sm:h-44 rounded-xl overflow-hidden bg-sky-100">
                       <img src={getAssetUrl(imgSrc)} alt={`Thumb ${idx + 1}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" />
                     </div>
                   ))}

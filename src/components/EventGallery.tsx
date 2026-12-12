@@ -112,12 +112,13 @@ export default function EventGallery() {
                     <div
                       key={imgIdx}
                       onClick={() => setActiveLightbox({ event, photoIndex: imgIdx })}
-                      className="group relative h-56 sm:h-64 rounded-2xl bg-slate-900 overflow-hidden cursor-pointer border border-sky-200/80 shadow-2xs hover:shadow-sky-100/70 hover:border-sky-400 transition-all duration-300"
+                      className="group relative h-72 sm:h-80 rounded-2xl bg-slate-950 overflow-hidden cursor-pointer border border-sky-200/80 shadow-2xs hover:shadow-sky-100/70 hover:border-sky-400 transition-all duration-300"
                     >
                       <img
                         src={getAssetUrl(imgSrc)}
                         alt={`${event.title} - Photo ${imgIdx + 1}`}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-900/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
                         <span className="self-start px-3 py-1 rounded-full bg-white/95 backdrop-blur-md text-slate-900 text-xs font-bold shadow-md flex items-center gap-1.5 transform translate-y-2 group-hover:translate-y-0 transition-all">

@@ -50,7 +50,7 @@ export default function Experience() {
               {volunteering.map((vol, i) => (
                 <div key={i} className="rounded-2xl border border-sky-200/80 bg-white/95 p-5 sm:p-6 shadow-2xs hover:shadow-sky-100/70 hover:border-sky-400/80 transition-all duration-300 group">
                   {/* Event Photo / Placeholder Container */}
-                  <div className="relative w-full h-36 mb-4 rounded-xl overflow-hidden border border-sky-200/70 bg-gradient-to-br from-sky-50 via-blue-50/40 to-slate-100 group-hover:border-sky-300 transition-colors">
+                  <div className="relative w-full h-52 sm:h-60 mb-4 rounded-xl overflow-hidden border border-sky-200/70 bg-gradient-to-br from-sky-50 via-blue-50/40 to-slate-100 group-hover:border-sky-300 transition-colors">
                     {vol.image ? (
                       <img
                         src={getAssetUrl(vol.image)}

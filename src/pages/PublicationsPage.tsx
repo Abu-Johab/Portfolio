@@ -73,7 +73,7 @@ export default function PublicationsPage() {
             Publications & Dataset Releases
           </h1>
           <p className="text-slate-600 mt-2 text-sm sm:text-base max-w-3xl font-normal leading-relaxed">
-            Comprehensive repository of 13 peer-reviewed published papers (SN Computer Science journal & IEEE/Springer conferences), 5 under-review journal manuscripts, and 2 dataset creations released on Mendeley Data.
+            Comprehensive repository of 4 peer-reviewed journal articles, 13+ IEEE/Springer conference papers, 3 under-review journal manuscripts, and 2 dataset creations released on Mendeley Data.
           </p>
         </div>
 

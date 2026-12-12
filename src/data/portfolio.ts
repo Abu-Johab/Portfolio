@@ -4,15 +4,16 @@ export const profile = {
   university: 'Pabna University of Science and Technology (PUST)',
   department: 'Computer Science and Engineering',
   tagline:
-    'B.Sc. Graduate in Computer Science and Engineering from PUST, Bangladesh. Research interests include hyperspectral imaging, spectroscopy, machine learning, explainable AI, and agricultural quality assessment.',
-  location: 'Pabna Sadar, Pabna, Bangladesh',
-  phone: '01980090945',
+    'Computer Science and Engineering graduate from Pabna University of Science and Technology (PUST), Bangladesh, with research experience in machine learning, hyperspectral imaging, spectroscopy, and explainable artificial intelligence (XAI). Research interests include Agentic-AI, hyperspectral foundation models, and AI-driven agricultural quality assessment.',
+  location: 'Bogura Sadar, Bogura, Bangladesh',
+  phone: '+8801980090945',
   email: 'abujohab.cse.pust@gmail.com',
   secondaryEmail: 'johab.210130@s.pust.ac.bd',
   github: 'https://github.com/Abu-Johab',
   kaggle: 'https://www.kaggle.com/mdabujohab',
   linkedin: 'https://www.linkedin.com/in/md-abu-johab-55a664380/',
   scholar: 'https://scholar.google.com/citations?user=a6P2w4kAAAAJ&hl=en&oi=ao',
+  researchgate: 'https://www.researchgate.net/profile/Md-Johab',
 };
 
 export const socials = [
@@ -61,7 +62,7 @@ export const socials = [
 export const about = [
   'I am a B.Sc. Engineer in Computer Science and Engineering from Pabna University of Science and Technology (PUST), Bangladesh.',
   'My core research interests encompass hyperspectral imaging, spectroscopy, machine learning, explainable AI (XAI), and agricultural quality assessment.',
-  'I actively publish peer-reviewed research, co-authoring 13+ papers across top international journals (SN Computer Science) and IEEE/Springer conferences in deep learning, medical imaging, and spectral data fusion.',
+  'I actively publish peer-reviewed research, co-authoring 4 journal articles and more than 13 conference papers in IEEE/Springer conferences.',
 ];
 
 export const skills = [
@@ -110,8 +111,8 @@ export const skills = [
       'Hyperspectral Imaging (HSI)',
       'Spectroscopy & Spectral Fusion',
       'Agricultural Quality Assessment',
-      'Medical Image Analysis (CT & MRI)',
-      'Gait & Silhouette Recognition',
+      'Image Analysis',
+      'NLP',
     ],
   },
   {
@@ -151,19 +152,19 @@ export const education = [
     degree: 'B.Sc. Engineering in Computer Science and Engineering',
     institution: 'Pabna University of Science and Technology (PUST), Pabna, Bangladesh',
     period: '2022 — 2026',
-    detail: 'Thesis Supervisor: Dr. Md. Toukir Ahmed | Thesis: Comparative Analysis of Explainable Spectroscopic-Fusion Models for Avocado Leaf Nitrogen Prediction',
-    grades: [{ term: 'CGPA', gpa: '3.65', scale: '4.00' }],
+    detail: 'CGPA: 3.70/4.00 (3rd among 41 students) | Thesis Supervisor: Dr. Md. Toukir Ahmed | Thesis: Comparative Analysis of Explainable Spectroscopic-Fusion Models for Avocado Leaf Nitrogen Prediction',
+    grades: [{ term: 'CGPA', gpa: '3.70', scale: '4.00' }],
   },
   {
     degree: 'Higher Secondary Certificate (HSC)',
-    institution: 'Rajshahi Board, Bangladesh',
+    institution: 'Govt. Azizul Haque College, Bogura, Bangladesh (Rajshahi Board)',
     period: '2020',
     detail: 'GPA: 5.00/5.00',
     grades: [{ term: 'GPA', gpa: '5.00', scale: '5.00' }],
   },
   {
     degree: 'Secondary School Certificate (SSC)',
-    institution: 'Rajshahi Board, Bangladesh',
+    institution: 'BIAM Model School and College, Bogura, Bangladesh (Rajshahi Board)',
     period: '2018',
     detail: 'GPA: 5.00/5.00',
     grades: [{ term: 'GPA', gpa: '5.00', scale: '5.00' }],
@@ -173,27 +174,27 @@ export const education = [
 export const experience = [
   {
     role: 'Research Assistant',
-    department: 'Department of Computer Science and Engineering',
+    department: 'Spectroscopic Perception & Explainable Computer-vision for Transdisciplinary Research using Artificial Intelligence Lab (SPECTRAL)',
     institution: 'Pabna University of Science and Technology (PUST)',
     location: 'Pabna, Bangladesh',
-    period: 'Jul 2025 — Jun 2026',
+    period: 'September 2025 — June 2026',
     description:
-      'Conducting research in hyperspectral imaging, spectroscopy, machine learning, explainable AI, and agricultural quality assessment under the Department of Computer Science and Engineering.',
+      'Conducted research on machine learning and deep learning for hyperspectral imaging and agricultural quality assessment, focusing on spectral-spatial fusion, explainable AI, experimental analysis, and scientific manuscript preparation.',
   },
 ];
 
 export const projects = [
   {
-    name: 'News App',
-    tech: 'Java · Object-Oriented Programming · Academic Coursework',
+    name: 'Autonomous Academic Literature Intelligence & Systematic Discovery Agent',
+    tech: 'Ollama · LangGraph · Python · Neuro-Symbolic AI',
     description:
-      'A Java-based news application developed as academic coursework, featuring structured data handling, news category filtering, and clean UI.',
+      'Built a 14-stage hybrid neuro-symbolic research agent using LangGraph, local Ollama (qwen2.5:14b), and Python to automate multi-database literature discovery, full-text PDF extraction, quality scoring, and evidence-grounded research gap synthesis.',
   },
   {
-    name: 'Hostel Management Web Project',
-    tech: 'Web Engineering · PHP / SQL / Database · Academic Coursework',
+    name: 'Hostel Management System – PUST',
+    tech: 'HTML · CSS · JavaScript · Node.js',
     description:
-      'A web application designed for hostel administration, automating student seat allocations, room management, and record administration.',
+      'Developed a web application for PUST hostel operations featuring a student portal for seat applications and status tracking, an admin dashboard for approvals and room allocations, and authenticated student/admin access.',
   },
 ];
 
@@ -209,6 +210,31 @@ export interface Publication {
 }
 
 export const publications: Publication[] = [
+  {
+    title: 'Hyperspectral Foundation Models for Agricultural Applications: Paradigms, Challenges, and Future Directions',
+    authors: 'Johab, M. A., ... Ahmed et al.',
+    venue: 'Advanced Intelligent Systems (Wiley) (Accepted for publication)',
+    year: '2026',
+    type: 'Journal',
+  },
+  {
+    title: 'Comparative Analysis of Explainable Spectroscopic-Fusion Models for Avocado Leaf Nitrogen Prediction',
+    authors: 'Johab, M. A., Hasan, M. M., Imtiaz, M. N., Khatun, M. M., Ferreira, M. V. d. S., Ahmed, M. W., & Ahmed, M. T.',
+    venue: 'AgriEngineering, 8(11), 488',
+    year: '2026',
+    type: 'Journal',
+    url: 'https://doi.org/10.3390/agriengineering8110488',
+    doi: '10.3390/agriengineering8110488',
+  },
+  {
+    title: 'Hyperspectral Imaging and Explainable Machine Learning for Broccoli Quality Assessment',
+    authors: 'Iqbal, S. M. H. S., Shikder, M. A., Islam, M. Z., Johab, M. A., Khatun, M. M., Imtiaz, M. N., Azam, M. S., Rahim, M. A., Ahmed, M. W., & Ahmed, M. T.',
+    venue: 'Food Analytical Methods, 19, 423',
+    year: '2026',
+    type: 'Journal',
+    url: 'https://doi.org/10.1007/s12161-026-03340-0',
+    doi: '10.1007/s12161-026-03340-0',
+  },
   {
     title: 'Literary Style Transfer in Bengali Literature Using Hybrid BERT-GAN Architecture: A Comprehensive Study on Tagore and Nazrul',
     authors: 'Nihal, H., Aman, N., Johab, M.A. et al.',
@@ -375,37 +401,23 @@ export interface Manuscript {
 
 export const underReview: Manuscript[] = [
   {
-    title: 'Comparative Analysis of Explainable Spectroscopic-Fusion Models for Avocado Leaf Nitrogen Prediction',
-    authors: 'Johab, M.A., et al.',
-    journal: 'Agri Engineering',
-    year: '2026',
-    status: 'Under Review',
-  },
-  {
-    title: 'Comparative Analysis of Explainable Hyperspectral Reconstruction Models for Mushroom Dry Matter Content Prediction',
-    authors: 'Johab, M.A., et al.',
-    journal: 'Food and Humanity',
-    year: '2026',
-    status: 'Under Review',
-  },
-  {
-    title: 'A Systematic Review on Hyperspectral Foundation Models',
-    authors: 'Johab, M.A., et al.',
-    journal: 'The Archive of Computational Engineering',
-    year: '2026',
-    status: 'Under Review',
-  },
-  {
-    title: 'Comparative Analysis of Explainable Hyperspectral Models for Broccoli Dry Matter Prediction',
-    authors: 'Johab, M.A., et al.',
-    journal: 'Food Analytical Methods (Special Issue: Advances in Chemometrics and Data Science for Food Analysis – Selected Contributions from the 16th Workshop of Chemometrics)',
+    title: 'A Systematic Review of Federated Learning for Hyperspectral Imaging in Agriculture',
+    authors: 'Islam M. Z., Johab, M. A., Ahmed et al.',
+    journal: 'WIREs Data Mining and Knowledge Discovery (Wiley)',
     year: '2026',
     status: 'Under Review',
   },
   {
     title: 'Explainable Artificial Intelligence for Spectroscopic Soil Quality Assessment: A Systematic Review',
-    authors: 'Johab, M.A., et al.',
-    journal: 'Earth Science Review',
+    authors: 'Khatun M. M., Johab, M. A., Ahmed et al.',
+    journal: 'Earth-Science Reviews (Elsevier)',
+    year: '2026',
+    status: 'Under Review',
+  },
+  {
+    title: 'Comparative Analysis of Explainable Hyperspectral Reconstruction Models for Mushroom Dry Matter Content Prediction',
+    authors: 'Azom S., Johab, M. A., Ahmed et al.',
+    journal: 'Food and Humanity (Elsevier)',
     year: '2026',
     status: 'Under Review',
   },
@@ -469,7 +481,7 @@ export const certifications: Certification[] = [
     category: 'Professional',
     description: 'Issued by the United Nations System Staff College (UNSSC) in collaboration with UNEP. Focused on practical tools and frameworks for structuring, implementing, and sustaining data-sharing systems tailored to regional needs.',
     url: 'https://unlearn.unssc.org/admin/tool/certificate/index.php?code=7022565078MJ',
-    pdf: '/certificates/7022565078MJ.pdf',
+    pdf: '/certificates/UN certificate.pdf',
   },
   {
     name: 'Mobile App Development (Android/Flutter/iOS)',
@@ -477,7 +489,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Professional',
     description: 'Professional training certification in modern cross-platform mobile development under ICT Division Bangladesh.',
-    image: '/certificates/edgecourse.jpeg',
+    image: '/certificates/Abu_Johab_training.jpeg',
   },
   {
     name: 'Supervised Machine Learning: Regression and Classification',
@@ -486,7 +498,25 @@ export const certifications: Certification[] = [
     category: 'Professional',
     credentialId: 'J5ZE3LKCEX6M',
     url: 'https://coursera.org/verify/J5ZE3LKCEX6M',
+    image: '/certificates/supervised ML.jpeg',
     pdf: '/certificates/Coursera J5ZE3LKCEX6M.pdf',
+  },
+  {
+    name: 'Advanced Learning Algorithms',
+    issuer: 'DeepLearning.AI & Stanford Online (Coursera)',
+    year: '2025',
+    category: 'Professional',
+    description: 'Completed DeepLearning.AI & Stanford Online specialization course on neural networks, decision trees, and ensemble methods.',
+    image: '/certificates/Advance algo.jpeg',
+    pdf: '/certificates/Advanced Algo.pdf',
+  },
+  {
+    name: 'What Is Generative AI?',
+    issuer: 'LinkedIn Learning',
+    year: '2025',
+    category: 'Professional',
+    description: 'Completed LinkedIn Learning certification covering generative AI fundamentals, foundation models, and real-world applications.',
+    image: '/certificates/Linkdein crtificate.jfif',
   },
   {
     name: 'Oral Presentation Certificate — Dual-Backbone Feature Fusion for Person Identification',
@@ -502,7 +532,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on Distinguishing Between Sadhu and Common Bengali Language Classification.',
-    image: '/certificates/iccit2.jfif',
+    image: '/certificates/iccit2.jpeg',
   },
   {
     name: 'Oral Presentation Certificate — Multi-Class Brain Tumor Classification with Interpretability',
@@ -510,7 +540,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on Multi-Class MRI-Based Brain Tumor Classification Using EfficientNet-B0 with Enhanced Interpretability.',
-    image: '/certificates/raaicon.jpeg',
+    image: '/certificates/Abu_Johab_Conf_presentation.jpeg',
   },
   {
     name: 'Oral Presentation Certificate — Interpretable Bone Fracture Detection Using XAI',
@@ -518,7 +548,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on Clinically Interpretable Bone Fracture Detection Using EfficientNet-B0 and XAI.',
-    image: '/certificates/comps.jpeg',
+    image: '/certificates/Abu_Johab_Conf_presentation1.jpeg',
   },
   {
     name: 'Oral Presentation Certificate — EEG-Based Depression Detection Using CNNs and Heatmaps',
@@ -526,7 +556,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on EEG-Based Depression Detection Using CNNs and Heatmaps.',
-    image: '/certificates/icdsaia.jpeg',
+    image: '/certificates/Abu_Johab_Conf_presentation2.jpeg',
   },
   {
     name: 'PECCII 2026 International Conference Volunteer Certificate',
@@ -534,7 +564,7 @@ export const certifications: Certification[] = [
     year: '2026',
     category: 'Professional',
     description: 'Official volunteer recognition certificate for managing technical sessions, registration logistics, and assisting international delegates at PECCII 2026.',
-    image: '/certificates/pecci.jpeg',
+    image: '/certificates/Abu_Johab_Conf_volunteer.jpeg',
   },
   {
     name: 'IEEE Idea Pitching Competition Certificate',
@@ -542,7 +572,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Professional',
     description: 'Official certificate awarded for participating and presenting innovative research concepts at IEEE Idea Pitching Competition.',
-    image: '/certificates/ieee.jpeg',
+    image: '/certificates/Abu_Johab_idea_pitching.jpeg',
   },
 ];
 
@@ -671,7 +701,6 @@ export const eventsGallery: EventItem[] = [
     images: [
       '/events/Workshop_1.jpeg',
       '/events/Workshop_2.jpeg',
-      '/events/Workshop_3.jpeg',
     ],
   },
   {

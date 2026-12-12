@@ -75,12 +75,12 @@ export default function Publications() {
               {publications.map((pub: Publication, i: number) => (
                 <article
                   key={pub.title + i}
-                  className="reveal rounded-2xl border border-slate-200/90 bg-white p-6 shadow-2xs hover:shadow-md hover:border-sky-400/60 transition-all duration-300"
+                  className="group reveal rounded-2xl border border-slate-200/90 bg-white p-6 shadow-2xs hover:-translate-y-1 hover:shadow-lg hover:shadow-sky-100/80 hover:border-sky-400 hover:bg-sky-50/30 transition-all duration-200"
                   style={{ transitionDelay: `${(i % 10) * 40}ms` }}
                 >
                   <div className="flex items-start justify-between gap-4">
                     <div className="flex items-start gap-4">
-                      <div className="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0 mt-0.5">
+                      <div className="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 group-hover:bg-sky-600 group-hover:text-white flex items-center justify-center shrink-0 mt-0.5 transition-colors duration-200">
                         <FileText size={20} />
                       </div>
                       <div>
@@ -97,7 +97,7 @@ export default function Publications() {
                           <span className="text-xs font-semibold text-slate-500">{pub.year}</span>
                         </div>
 
-                        <h3 className="font-['Sora'] text-base font-bold text-slate-900 leading-snug">
+                        <h3 className="font-['Sora'] text-base font-bold text-slate-900 group-hover:text-sky-800 leading-snug transition-colors duration-200">
                           {pub.title}
                         </h3>
                         <p className="text-sm text-slate-600 font-medium mt-1.5">{pub.authors}</p>

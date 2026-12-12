@@ -1,15 +1,16 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Home from '@/pages/Home';
-import AboutPage from '@/pages/AboutPage';
-import ExperiencePage from '@/pages/ExperiencePage';
-import PublicationsPage from '@/pages/PublicationsPage';
-import CertificationsPage from '@/pages/CertificationsPage';
-import GalleryPage from '@/pages/GalleryPage';
-import ProjectsPage from '@/pages/ProjectsPage';
-import ContactPage from '@/pages/ContactPage';
+
+const AboutPage = lazy(() => import('@/pages/AboutPage'));
+const ExperiencePage = lazy(() => import('@/pages/ExperiencePage'));
+const PublicationsPage = lazy(() => import('@/pages/PublicationsPage'));
+const CertificationsPage = lazy(() => import('@/pages/CertificationsPage'));
+const GalleryPage = lazy(() => import('@/pages/GalleryPage'));
+const ProjectsPage = lazy(() => import('@/pages/ProjectsPage'));
+const ContactPage = lazy(() => import('@/pages/ContactPage'));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -17,6 +18,27 @@ function ScrollToTop() {
     window.scrollTo(0, 0);
   }, [pathname]);
   return null;
+}
+
+function AnimatedRoutes() {
+  const location = useLocation();
+  return (
+    <div key={location.pathname} className="page-enter">
+      <Suspense fallback={<div className="min-h-[60vh] flex items-center justify-center text-sm text-slate-500 font-medium">Loading...</div>}>
+        <Routes location={location}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/experience" element={<ExperiencePage />} />
+          <Route path="/publications" element={<PublicationsPage />} />
+          <Route path="/certifications" element={<CertificationsPage />} />
+          <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="*" element={<Home />} />
+        </Routes>
+      </Suspense>
+    </div>
+  );
 }
 
 export default function App() {
@@ -31,17 +53,7 @@ export default function App() {
 
         <Navbar />
         <main className="flex-1">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/experience" element={<ExperiencePage />} />
-            <Route path="/publications" element={<PublicationsPage />} />
-            <Route path="/certifications" element={<CertificationsPage />} />
-            <Route path="/gallery" element={<GalleryPage />} />
-            <Route path="/projects" element={<ProjectsPage />} />
-            <Route path="/contact" element={<ContactPage />} />
-            <Route path="*" element={<Home />} />
-          </Routes>
+          <AnimatedRoutes />
         </main>
         <Footer />
       </div>

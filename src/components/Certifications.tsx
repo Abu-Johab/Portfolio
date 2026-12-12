@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { createPortal } from 'react-dom';
 import { certifications, Certification } from '@/data/portfolio';
 import { getAssetUrl } from '@/utils/assets';
 import { useReveal } from '@/hooks/useReveal';
@@ -31,7 +32,7 @@ export default function Certifications() {
 
   return (
     <section id="certifications" ref={ref} className="py-20 sm:py-24 px-4 sm:px-6 bg-gradient-to-b from-sky-50/40 via-blue-50/20 to-slate-50 min-h-screen">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
           <div>
             <SectionHeading index="07" title="Certifications & Achievements" />
@@ -104,6 +105,7 @@ export default function Certifications() {
                         <img
                           src={getAssetUrl(cert.image)}
                           alt={cert.name}
+                          loading="lazy"
                           className="w-full h-full object-contain rounded-lg group-hover/img:scale-102 transition-transform duration-300 shadow-2xs"
                         />
                         <div className="absolute inset-0 bg-slate-950/60 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 flex items-center justify-center p-3">
@@ -115,17 +117,18 @@ export default function Certifications() {
                     ) : cert.pdf ? (
                       <div
                         onClick={() => setActivePdfModal({ title: cert.name, pdfUrl: cert.pdf! })}
-                        className="w-full h-full bg-gradient-to-br from-slate-900 via-sky-950 to-blue-950 text-white flex flex-col items-center justify-center p-4 text-center cursor-pointer relative overflow-hidden group/pdf"
+                        className="w-full h-full relative cursor-pointer group/pdf overflow-hidden flex items-center justify-center bg-slate-100/80 p-1.5"
                       >
-                        <div className="w-12 h-12 rounded-2xl bg-sky-500/20 border border-sky-400/40 text-sky-300 flex items-center justify-center mb-2 group-hover/pdf:scale-110 group-hover/pdf:bg-sky-500 group-hover/pdf:text-white transition-all duration-300 shadow-md">
-                          <FileText size={24} />
+                        <iframe
+                          src={`${getAssetUrl(cert.pdf)}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
+                          title={cert.name}
+                          className="w-full h-full rounded-lg pointer-events-none border-0 bg-white"
+                        />
+                        <div className="absolute inset-0 bg-slate-950/60 opacity-0 group-hover/pdf:opacity-100 transition-opacity duration-300 flex items-center justify-center p-3">
+                          <span className="px-4 py-2 rounded-full bg-white text-slate-900 text-xs font-extrabold shadow-lg flex items-center gap-2">
+                            <FileText size={16} className="text-sky-600" /> View & Expand Certificate
+                          </span>
                         </div>
-                        <span className="text-xs font-bold font-['Sora'] tracking-tight flex items-center gap-1.5 text-sky-200">
-                          Verified PDF Certificate
-                        </span>
-                        <span className="text-[11px] text-slate-300 font-semibold mt-2 inline-flex items-center gap-1 bg-white/10 px-3 py-1 rounded-full border border-white/10 group-hover/pdf:bg-white/20 transition-colors">
-                          Preview Certificate Document &rarr;
-                        </span>
                       </div>
                     ) : (
                       <div className="w-full h-full bg-gradient-to-br from-sky-50 via-blue-50/60 to-slate-100 flex flex-col items-center justify-center p-4 text-center relative overflow-hidden">
@@ -209,7 +212,7 @@ export default function Certifications() {
       </div>
 
       {/* Image Lightbox Modal Viewer */}
-      {activeImageModal && (
+      {activeImageModal && createPortal(
         <div
           className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 animate-in fade-in duration-200"
           onClick={() => setActiveImageModal(null)}
@@ -260,11 +263,12 @@ export default function Certifications() {
               />
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
 
       {/* PDF Modal Viewer */}
-      {activePdfModal && (
+      {activePdfModal && createPortal(
         <div className="fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
           <div className="bg-white rounded-3xl border border-slate-200 shadow-2xl max-w-4xl w-full h-[85vh] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200">
             {/* Modal Header */}
@@ -314,7 +318,8 @@ export default function Certifications() {
               />
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </section>
   );
