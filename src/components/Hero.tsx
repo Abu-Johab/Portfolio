@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Code2, GraduationCap, BookOpen, Database, Sparkles, ExternalLink, Mail, Github, Linkedin, Download } from 'lucide-react';
 import { profile, publications, underReview, datasetCreations } from '@/data/portfolio';
+import { getAssetUrl } from '@/utils/assets';
 
 export default function Hero() {
   const journalCount = publications.filter((p) => p.type === 'Journal').length;
@@ -115,7 +116,7 @@ export default function Hero() {
                   </a>
                 )}
                 <a
-                  href="/certificates/Abu_Johab_CV.pdf"
+                  href={getAssetUrl('/certificates/Abu_Johab_CV.pdf')}
                   download="Abu_Johab_CV.pdf"
                   className="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold transition-all inline-flex items-center gap-1.5 border border-sky-600 shadow-xs"
                 >
@@ -129,7 +130,7 @@ export default function Hero() {
             <div className="flex justify-center lg:justify-end">
               <div className="relative w-56 h-64 sm:w-64 sm:h-72 lg:w-72 lg:h-80 rounded-3xl overflow-hidden border-2 border-white shadow-xl ring-1 ring-sky-200/90 bg-white">
                 <img
-                  src="/certificates/Abu_johab_img.jpeg"
+                  src={getAssetUrl('/certificates/Abu_johab_img.jpeg')}
                   alt={profile.name}
                   className="w-full h-full object-cover object-top"
                 />
