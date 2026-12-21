@@ -548,7 +548,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on Clinically Interpretable Bone Fracture Detection Using EfficientNet-B0 and XAI.',
-    image: '/certificates/Abu_Johab_Conf_presentation1.jpeg',
+    image: '/certificates/Abu_Johab_Conf_presentation2.jpeg',
   },
   {
     name: 'Oral Presentation Certificate — EEG-Based Depression Detection Using CNNs and Heatmaps',
@@ -556,7 +556,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on EEG-Based Depression Detection Using CNNs and Heatmaps.',
-    image: '/certificates/Abu_Johab_Conf_presentation2.jpeg',
+    image: '/certificates/Abu_Johab_Conf_presentation1.jpeg',
   },
   {
     name: 'PECCII 2026 International Conference Volunteer Certificate',
