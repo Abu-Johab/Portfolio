@@ -559,6 +559,14 @@ export const certifications: Certification[] = [
     image: '/certificates/Abu_Johab_Conf_presentation.jpeg',
   },
   {
+    name: 'Oral Presentation Certificate — Alzheimer’s Disease Detection',
+    issuer: 'International Conference Presentation',
+    year: '2025',
+    category: 'Oral Presentation',
+    description: 'Awarded for delivering oral presentation on deep learning-based Alzheimer’s disease classification and analysis.',
+    image: '/certificates/Abu_Johab_Conf_presentation1.jpeg',
+  },
+  {
     name: 'PECCII 2026 International Conference Volunteer Certificate',
     issuer: 'PECCII 2026 International Conference Committee',
     year: '2026',
