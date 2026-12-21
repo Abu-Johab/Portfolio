@@ -540,7 +540,7 @@ export const certifications: Certification[] = [
     year: '2025',
     category: 'Oral Presentation',
     description: 'Awarded for delivering oral presentation on Multi-Class MRI-Based Brain Tumor Classification Using EfficientNet-B0 with Enhanced Interpretability.',
-    image: '/certificates/Abu_Johab_Conf_presentation1.jpeg',
+    image: '/certificates/Abu_Johab_Conf_presentation3.jpeg',
   },
   {
     name: 'Oral Presentation Certificate — Interpretable Bone Fracture Detection Using XAI',
